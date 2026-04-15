@@ -1,0 +1,40 @@
+/* ===========================
+   FLOWBITE & TAILWIND CSS PROJECT
+   ===========================
+   
+   This portfolio uses Flowbite components and Tailwind CSS for styling.
+   Most styling is done via Tailwind classes in the HTML.
+   Only custom styles are defined here.
+*/
+
+/* Smooth scroll behavior */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Custom animations if needed */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Gallery item animation */
+.gallery-item {
+    animation: fadeIn 0.3s ease-in;
+}
+
+/* Ensure proper image sizing */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Custom link underline animation */
+a {
+    transition: all 0.3s ease;
+}
+
